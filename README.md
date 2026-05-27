@@ -1,16 +1,36 @@
-## Hi there 👋
+# Samreen Shaikh
 
-<!--
-**SAMREEN111-hash/SAMREEN111-hash** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build things that work — REST APIs, AI agents, reconciliation engines, React dashboards.
+Java · Python · FastAPI · Spring Boot · LangChain. Based in Pune.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Work
+
+**[ReconcileAI](https://github.com/SAMREEN111-hash/ReconcileAI)**
+Autonomous AI agent for financial reconciliation. Agentic tool-calling loop — no hardcoded execution order.
+Confidence-scored matching, exception flagging, audit trails.
+`Python` `FastAPI` `React 18` `LangChain` `PostgreSQL`
+
+**[AegisFlow AI](https://github.com/SAMREEN111-hash/AegisFlow-AI)**
+Fintech backend built for scale. Transaction ingestion, reconciliation engine, granular JWT/RBAC security.
+`Java 21` `Spring Boot 3` `Spring Security` `PostgreSQL` `Flyway` `Docker`
+
+**[CyberTriage](https://github.com/SAMREEN111-hash/cybertriage)**
+Automated MDR alert triage. MITRE ATT&CK mapping, 0–100 risk scoring, AbuseIPDB threat intel.
+22 async integration tests.
+`Python` `FastAPI` `PostgreSQL` `Docker`
+
+---
+
+### Open Source
+
+**OWASP BLT** — ORM decoupling and data-access abstraction in production Django codebase.
+Architectural discussions with senior maintainers.
+
+**Oppia** — Assigned high-impact backend logging issue. Diagnosed Puppeteer CI deadlock,
+fix approved by 2 maintainers. Cut test runtime from 976s → 60s.
+
+---
+
+`Java` `Python` `JavaScript` `Spring Boot 3` `FastAPI` `React 18` `LangChain` `PostgreSQL` `Docker`
