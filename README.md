@@ -7,6 +7,10 @@ Java · Python · FastAPI · Spring Boot · LangChain. Based in Pune.
 
 ### Work
 
+**AlertNotes** — Incident memory & alert ops platform. Grafana Alertmanager webhook ingestion, Slack auto-posting, fingerprint-based CLI lookup. Reduces MTTR in NOC workflows. `Python` `FastAPI` `Docker` `Grafana Alertmanager` `Slack API`
+
+**Engineering Memory** — Infrastructure change tracking API. Enforces documented rationale for every config change via Draft→Complete lifecycle. No undocumented infra changes. `Python` `FastAPI` `PostgreSQL` `Docker Compose`
+
 **[ReconcileAI](https://github.com/SAMREEN111-hash/ReconcileAI)**
 Autonomous AI agent for financial reconciliation. Agentic tool-calling loop — no hardcoded execution order.
 Confidence-scored matching, exception flagging, audit trails.
