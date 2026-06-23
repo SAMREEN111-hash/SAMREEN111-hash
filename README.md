@@ -1,7 +1,6 @@
 # Samreen Shaikh
 
-I build things that work — REST APIs, AI agents, reconciliation engines, React dashboards.
-Java · Python · FastAPI · Spring Boot · LangChain. Based in Pune.
+"I build things that work and stay up. Python · FastAPI · Docker · Linux. Based in Pune."
 
 ---
 
